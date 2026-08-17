@@ -18,19 +18,17 @@ That is the whole of what we know.
 
 ---
 
-## Assumptions we are currently carrying
+## Assumptions we are carrying
+
+*None recorded yet.*
 
 An assumption is fine as long as it's written down and labelled as one. It's the unexamined ones that sink this kind of work.
 
-Three are already buried in the paragraph above. They were not stated as assumptions — they were stated as if they were facts, which is how most briefs arrive:
+When you spot one, add it here.
 
-| Assumption | Where it came from | Tested? |
+| Assumption | Where it came from | Have we worked out whether it holds? |
 |---|---|---|
-| There are enough people in and around Dwarahat who would want this | Asserted in the situation | No |
-| Enough of those people would actually pay for it | Asserted in the situation | No |
-| The family restaurant is an advantage rather than a constraint | Implied in the situation | No |
-
-Add to this list whenever you spot one, in the brief or in each other's reasoning. Removing one because we worked out whether it actually holds is better than adding one.
+| | | |
 
 ---
 

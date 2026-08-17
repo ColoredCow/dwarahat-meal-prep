@@ -52,11 +52,11 @@ Not *think, write your final answer, submit*. This, repeatedly:
 
 **4. Discuss.** Say what you think it means, and let someone argue with you.
 
-> *"If they're mostly delivering single meals around Dwarahat, the cost of getting each meal to someone might matter more than the cost of the food. Does that change what we think they're actually selling?"*
+> *"I don't think we've agreed on what these brothers are actually selling. Two of us seem to be answering different questions."*
 
 **5. Improve.** Go back to it.
 
-> *"I said earlier that students would be the obvious first customers. Thinking about it more, most of us don't have that kind of money to spend on food. I think I was wrong."*
+> *"I argued the opposite of this last week. I've changed my mind, and here's what changed it."*
 
 That is a good outcome, not a failure, and it will be treated as one of the better things that happens here.
 
@@ -69,12 +69,12 @@ Any one of these:
 | | Example |
 |---|---|
 | **Ask** | "Who is actually the customer here?" |
-| **Reason it through** | "If most orders are one meal at a time, delivery might cost more than the food does." |
-| **Bring what you know** | "I've eaten around Dwarahat for three years. Here's what's actually available, and roughly what it costs." |
-| **Challenge** | "I don't think meal preparation is the real problem." |
-| **Calculate** | "At that price, delivery would eat this much of the order." |
-| **Propose an experiment** | "Before building anything — try taking twenty pre-orders and see what happens." |
-| **Improve an idea** | "The previous proposal ignores what happens in winter." |
+| **Reason it through** | "I worked through the numbers on this and it doesn't come out where I expected." |
+| **Bring what you know** | "I've lived here for three years, and what's written above doesn't match what I see." |
+| **Challenge** | "I don't think this is actually the problem we think it is." |
+| **Name an assumption** | "We've been treating something as a fact when nobody has checked it." |
+| **Propose an experiment** | "Before building anything — here's the cheapest way to find out if this is real." |
+| **Improve an idea** | "The proposal above misses something. Here's what." |
 | **Change your mind** | "I thought X. Now I think Z, and here's what shifted it." |
 
 The last one is the most valuable and the rarest. Do it out loud.
