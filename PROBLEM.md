@@ -30,7 +30,7 @@ Three are already buried in the paragraph above. They were not stated as assumpt
 | Enough of those people would actually pay for it | Asserted in the situation | No |
 | The family restaurant is an advantage rather than a constraint | Implied in the situation | No |
 
-Add to this list whenever you spot one, in the brief or in each other's reasoning. Removing one by testing it is better than adding one.
+Add to this list whenever you spot one, in the brief or in each other's reasoning. Removing one because we worked out whether it actually holds is better than adding one.
 
 ---
 
@@ -38,9 +38,9 @@ Add to this list whenever you spot one, in the brief or in each other's reasonin
 
 *Nothing yet.*
 
-This is the section that should grow. Something belongs here once it's been established — and established means somebody found out, not somebody argued well.
+This is the section that should grow. Something belongs here once it's been established — and established means we can say why we believe it, not just that somebody said it confidently.
 
-| What we understand | How we know | Who established it | Date |
+| What we understand | Where it came from | Who | Date |
 |---|---|---|---|
 | | | | |
 

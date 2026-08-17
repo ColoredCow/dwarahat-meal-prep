@@ -6,11 +6,12 @@
 
 <!-- What does this change about how we understand the problem? -->
 
-## Evidence
+## Where does this come from?
 
-<!-- Where did this come from? Who did you speak to, what did you look at,
-     what did you count? If it came from your head rather than the world,
-     say that — it's still worth adding, just label it. -->
+<!-- Just say which — anything counts as long as you label it honestly.
+     Your own reasoning. A calculation. Something you looked up. Something
+     you know from living here. Something someone mentioned. A guess is
+     fine too, as long as you call it a guess. -->
 
 ## What am I unsure about?
 
