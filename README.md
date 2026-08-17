@@ -48,7 +48,7 @@ Not *think, write your final answer, submit*. This, repeatedly:
 
 **2. Look into it.** Do something that makes you less unsure than you were. Think it through properly. Do the arithmetic. Look something up. Use what you already know from living here. And if you happen to be able to ask somebody, that's a bonus — but **you do not need to go anywhere or interview anyone to contribute here.** Most of the useful work on this problem can be done sitting down.
 
-**3. Contribute.** Make your thinking visible — a comment, or a change to one of the files.
+**3. Contribute.** Make your thinking visible — as a comment on an issue, or as a change to the problem statement.
 
 **4. Discuss.** Say what you think it means, and let someone argue with you.
 
@@ -60,7 +60,7 @@ Not *think, write your final answer, submit*. This, repeatedly:
 
 That is a good outcome, not a failure, and it will be treated as one of the better things that happens here.
 
-**6. Merge.** When the group agrees something genuinely improves our understanding, it goes into the main files. So the main branch stays the group's current best understanding — not a log of everything anyone ever thought.
+**6. Merge.** When the group agrees something genuinely improves our understanding, it goes into [`PROBLEM.md`](PROBLEM.md). So the problem statement stays the group's current best understanding — not a log of everything anyone ever thought.
 
 ## What counts as a contribution
 
@@ -85,7 +85,7 @@ The last one is the most valuable and the rarest. Do it out loud.
 
 **Questions and discussion → [Issues](../../issues).** Nothing to install, works on a phone. This is where most of the work happens.
 
-**Changes to the files → a Pull Request.** Two ways, pick whichever you're comfortable with.
+**Changes to the problem statement → a Pull Request.** Two ways, pick whichever you're comfortable with.
 
 *From the browser, if you've never used Git:*
 
@@ -110,12 +110,11 @@ That last question is not a formality. Saying what might be wrong with your own 
 
 ## Where things live
 
-| | |
-|---|---|
-| [`PROBLEM.md`](PROBLEM.md) | The situation as we currently understand it, and the assumptions we're carrying. Changes as we learn. |
-| [`RESEARCH.md`](RESEARCH.md) | What we know, and where each piece of it came from. |
-| [`DECISIONS.md`](DECISIONS.md) | What we've concluded, what we've ruled out, and why. |
-| [Issues](../../issues) | Open questions and the conversation around them. |
+Two places, and that's deliberate.
+
+**[Issues](../../issues)** — every open question, and all the discussion around it. This is where most of the work happens, and where almost all of your contributions will live.
+
+**[`PROBLEM.md`](PROBLEM.md)** — the one file. It holds the situation as we currently understand it, the assumptions we're carrying, and what we've worked out that we didn't know at the start. It changes by Pull Request as we learn things.
 
 Pick up an issue by saying so in a comment. Reference it in your pull request (`Closes #13`) so the chain from question to reasoning to decision stays traceable.
 
