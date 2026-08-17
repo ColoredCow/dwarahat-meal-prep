@@ -1,8 +1,8 @@
 # The problem, as currently understood
 
-**This file is meant to change.** Right now it says almost nothing, because almost nothing has been established. As things get worked out, open a Pull Request and fold them in here.
+**This file is meant to change.** Right now it says almost nothing, because almost nothing has been established. As things get worked out, open a Pull Request and fold them in.
 
-Read [`README.md`](README.md) first if you have not.
+Read [`README.md`](README.md) first if you haven't.
 
 ---
 
@@ -12,67 +12,43 @@ Two brothers in Dwarahat run their family's restaurant. Both train. They have no
 
 They want to know whether this is a business, and what to do first.
 
-That is the whole of what we know. Everything below is open.
+That is the whole of what we know.
 
----
-
-## What we have established
-
-*Nothing yet.*
-
-When something is settled — and settled means somebody found out, not somebody argued well — it moves here. Each entry should say what we know, and how we know it.
-
-| What we know | How we know it | Who established it | Date |
-|---|---|---|---|
-| | | | |
-
----
-
-## What we have ruled out
-
-*Nothing yet.*
-
-Ruling something out is real progress and it belongs here. So does the reason.
-
-| What we ruled out | Why | Who | Date |
-|---|---|---|---|
-| | | | |
-
----
-
-## Open questions
-
-The five below are only a starting point. They are deliberately broad, and none of them is the interesting version of itself yet — making them sharper is part of the work.
-
-Track discussion in [Issues](../../issues) rather than here. This list is for the shape of what is unresolved.
-
-1. Who exactly is the customer?
-2. Is the problem real?
-3. What would they actually pay for?
-4. What would the business need to get right?
-5. What could make this fail?
-
-**Questions we had not thought of, added by contributors:**
-
-*None yet.* Adding one here is one of the more valuable things you can do.
+**No list of open questions appears here on purpose.** The questions are yours to raise, and they live in [Issues](../../issues). If this file told you what to ask, the exercise would already be over.
 
 ---
 
 ## Assumptions we are currently carrying
 
-Assumptions are fine as long as they are written down and labelled. An unexamined assumption is what sinks this kind of work.
+An assumption is fine as long as it's written down and labelled as one. It's the unexamined ones that sink this kind of work.
 
-| Assumption | Whose | Tested? |
+Three are already buried in the paragraph above. They were not stated as assumptions — they were stated as if they were facts, which is how most briefs arrive:
+
+| Assumption | Where it came from | Tested? |
 |---|---|---|
-| There are enough people in and around Dwarahat who would want this | Stated in the situation, untested | No |
-| Those people would pay for it | Stated in the situation, untested | No |
-| The family restaurant is an advantage rather than a constraint | Implied in the situation, untested | No |
+| There are enough people in and around Dwarahat who would want this | Asserted in the situation | No |
+| Enough of those people would actually pay for it | Asserted in the situation | No |
+| The family restaurant is an advantage rather than a constraint | Implied in the situation | No |
 
-Add to this list whenever you notice one. Removing one by testing it is better.
+Add to this list whenever you spot one, in the brief or in each other's reasoning. Removing one by testing it is better than adding one.
+
+---
+
+## What we now understand that we didn't at the start
+
+*Nothing yet.*
+
+This is the section that should grow. Something belongs here once it's been established — and established means somebody found out, not somebody argued well.
+
+| What we understand | How we know | Who established it | Date |
+|---|---|---|---|
+| | | | |
 
 ---
 
 ## Changelog
+
+Every change to this file gets a line here, so the evolution of the thinking stays readable at the end.
 
 | Version | What changed | Who | Date |
 |---|---|---|---|

@@ -22,6 +22,16 @@ So they start thinking:
 
 That is where we stop, and where you start.
 
+## Your first contribution
+
+Not a solution. Not a plan. This:
+
+> **Open an [Issue](../../issues) with one question you think we need to answer before we can decide whether this business makes sense.**
+
+That is the whole of the first step. One question. It takes two minutes and it is a real contribution — the question list for this problem does not exist yet, and it is going to be built by whoever turns up.
+
+Your second contribution is to pick a question — yours or someone else's — and go find something out about it.
+
 ## What we are not doing
 
 Not an app. Not code. Not a technology choice.
@@ -30,35 +40,80 @@ And not assuming that a meal-delivery business is even the right answer.
 
 If a pull request contains code, it gets closed. We build after we have agreed what is worth building and why. That is not a rule invented for this exercise — it is how we work.
 
-## Where to start
+## The cycle
 
-Start with the problem.
+Not *think, write your final answer, submit*. This, repeatedly:
 
-- Who exactly is the customer?
-- Is the problem real?
-- What would they actually pay for?
-- What would the business need to get right?
-- What could make this fail?
+**1. Notice.** Something catches your attention. *"I'm not sure there are enough people in Dwarahat who'd want this."* Don't solve it. Turn it into a question or a hypothesis.
 
-And then keep going.
+**2. Investigate.** Do something that reduces the uncertainty. Research it, talk to people, look at who already does something similar, watch what people actually do today, calculate something, test the assumption.
 
-Food has far more moving parts than it looks like from the outside, and some of them have killed real companies. Those are not listed here. Working out what they are is a large part of the exercise.
+> **Don't present an opinion when you could investigate it instead.**
 
-You will probably find more questions than answers. Good. That is the exercise.
+**3. Contribute.** Make what you found visible — a comment, or a change to one of the files.
 
-## How to contribute
+**4. Discuss.** Say what it means and let someone argue with you. *"Three people told me they'd pay ₹150–200 for lunch, but only with delivery included. Does that change our assumption that convenience is the main thing we're selling?"*
 
-Three ways, in increasing order of weight.
+**5. Improve.** Go back to it. *"After talking to three more people I think my original assumption was wrong."* That is a good outcome, not a failure, and it will be treated as one of the better things that happens here.
 
-**1. Ask a question.** Open an [Issue](../../issues). Anything you think we have not answered and should. Questions are contributions — often the best ones.
+**6. Merge.** When the group agrees something genuinely improves our understanding, it goes into the main files. So the main branch stays the group's current best understanding — not a log of everything anyone ever thought.
 
-**2. Answer one.** Comment on an existing issue. If you went and found something out — talked to someone who runs a kitchen, checked what something actually costs in the Dwarahat market, asked three people who train whether they would really pay — say so.
+## What counts as a contribution
 
-**Something you found out beats something you thought of.**
+Any one of these:
 
-**3. Change the problem statement.** When something is settled enough, open a Pull Request editing [`PROBLEM.md`](PROBLEM.md) to fold it in. This is the highest-value contribution here, and the one that shapes what everyone else works on.
+| | Example |
+|---|---|
+| **Ask** | "Who is actually the customer here?" |
+| **Investigate** | "I spoke to five people who train regularly…" |
+| **Challenge** | "I don't think meal preparation is the real problem." |
+| **Add evidence** | "Three services in the area already do something like this." |
+| **Calculate** | "At that price, delivery eats X% of the order." |
+| **Propose an experiment** | "Before building anything — try taking 20 pre-orders." |
+| **Improve an idea** | "The previous proposal ignores what happens in winter." |
+| **Change your mind** | "I thought X. After looking at Y, I now think Z." |
 
-You can add questions, challenge assumptions, research something, point out a risk, suggest an experiment, disagree with someone else's thinking, and change your mind later. All of that counts.
+The last one is the most valuable and the rarest. Do it out loud.
+
+Something you found out beats something you thought of.
+
+## How to actually contribute
+
+**Questions and discussion → [Issues](../../issues).** Nothing to install, works on a phone. This is where most of the work happens.
+
+**Changes to the files → a Pull Request.** Two ways, pick whichever you're comfortable with.
+
+*From the browser, if you've never used Git:*
+
+> Open the file → click the pencil icon → make your change → "Create a new branch and start a pull request" → describe it → done.
+
+GitHub handles everything else. You do not need to know what a fork is.
+
+*From the command line, if you already know Git:*
+
+> Fork → branch → commit → push → open a Pull Request.
+
+Every pull request answers four questions. The template will prompt you.
+
+```
+What did I add?
+Why does it matter?
+Evidence — where did this come from?
+What am I unsure about?
+```
+
+That last question is not a formality. Saying what might be wrong with your own contribution is worth more here than sounding certain.
+
+## Where things live
+
+| | |
+|---|---|
+| [`PROBLEM.md`](PROBLEM.md) | The situation as we currently understand it, and the assumptions we're carrying. Changes as we learn. |
+| [`RESEARCH.md`](RESEARCH.md) | What we found out, and how we found it out. |
+| [`DECISIONS.md`](DECISIONS.md) | What we've concluded, what we've ruled out, and why. |
+| [Issues](../../issues) | Open questions and the conversation around them. |
+
+Pick up an issue by saying so in a comment. Reference it in your pull request (`Closes #13`) so the chain from question to evidence to decision stays traceable.
 
 ## Work with each other
 
@@ -68,22 +123,35 @@ Build on someone else's thinking. Try to break an idea before trying to improve 
 
 **One rule that helps: before you open a new question, comment on somebody else's.**
 
+There is no daily quota and you are not expected to show up every day. Contribute when you have something that moves the problem forward.
+
 ## The shape of it
 
 About three weeks.
 
-**Week one — who is this for, and what is actually broken?**
-Not "people want healthy food." Who specifically, what do they do today instead, and what does that cost them in money or time or both.
+**Week one — understand.** Who is this for, and what is actually broken? Not "people want healthy food." Who specifically, what do they do today instead, and what does that cost them in money or time or both. Don't try to solve anything yet.
 
-**Week two — what makes it hard?**
-Here, in Dwarahat, not food businesses in general. Go and find things out. This is the week where whoever leaves their room pulls ahead.
+**Week two — investigate.** What makes this hard, here, in Dwarahat — not food businesses in general. Go and find things out. This is the week where whoever leaves their room pulls ahead.
 
-**Week three — does the math work, and what is the first move?**
-Whether this can make money. What you would actually do first, with what, and why that before anything else.
+**Week three — challenge, then decide.** Try to break your own current understanding. Then work out whether the math works and what the first move should be.
 
-**Then we present.** Deepak will be at KEC at the end of August or the start of September. Whoever has been working on this presents what we have got — in person, and to each other.
+Food has far more moving parts than it looks like from the outside, and some of them have killed real companies. Those are not listed anywhere in this repo. Working out what they are is a large part of the exercise.
 
-By then we should be able to look back and see how the thinking evolved: from a vague business idea to a reasoned view on whether and how this business could actually work.
+## Then we present
+
+Deepak will be at KEC at the end of August or the start of September. Whoever has been working on this presents what we've got — in person, and to each other.
+
+Not a project presentation. The ask is: **convince me.** Which means answering:
+
+1. What did we think at the start?
+2. What did we find out?
+3. What changed our minds?
+4. What do we still not know?
+5. What would we actually do?
+6. What would we test before spending real money?
+7. What would we deliberately **not** build yet?
+
+That last one is the hard one.
 
 ## What good looks like here
 
@@ -95,14 +163,44 @@ By then we should be able to look back and see how the thinking evolved: from a 
 
 Nothing here is graded and there is no answer key.
 
-There is a view on this from our side, and it is being kept back until you have done yours. Hearing it first would only give you something to agree with.
+There is a view on this from our side, and it is being held back until you've done yours. Hearing it first would only give you something to agree with.
 
 **What is being read is not who is cleverest. It is how you think when nobody has given you the answer first.**
 
-## Getting started
+## Why it's built this way
 
-New to GitHub? It takes about two minutes. Make an account, open an [Issue](../../issues), and write what you think. That is genuinely all it takes.
+```
+                 A REAL SITUATION
+                        |
+                "What is the problem?"
+                        |
+                    QUESTIONS
+                        |
+                  INVESTIGATION
+                        |
+                     EVIDENCE
+                        |
+                     DISCUSSION
+                        |
+               ASSUMPTIONS CHANGE
+                        |
+                    DECISIONS
+                        |
+                   EXPERIMENTS
+                        |
+                 RECOMMENDATION
+                        |
+                    ONLY THEN
+                        |
+                   TECHNOLOGY
+```
 
-Stuck? Walk into the ColoredCow office on campus in the T&P building. Abhishek is there and will set you up.
+Technology is the consequence of understanding the problem, not the starting point.
 
-And if GitHub is a real blocker right now, email instead. Do not let the tool be the reason you did not contribute.
+## Getting help
+
+New to GitHub? Opening an issue takes two minutes and needs nothing installed.
+
+Stuck? Walk into the ColoredCow office on campus in the T&P building. Abhishek is there and will get you set up.
+
+And if GitHub is genuinely blocking you, email instead. Don't let the tool be the reason you didn't contribute.
