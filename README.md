@@ -6,21 +6,15 @@ We are going to work out whether a business is worth building — before anyone 
 
 ## The situation
 
-The situation below is based on a real business we work with. The details have been changed and anonymised.
+Based on a real business we work with. The details have been changed and anonymised.
 
-Imagine two brothers in Dwarahat.
+Two brothers in Dwarahat. Their family has run a restaurant here for years. Both of them train.
 
-Their family has been running a restaurant for years. Both brothers are into fitness, and they have started noticing something around them.
+They have started noticing something around them. There are people who work long hours, people who train regularly, and people who care about what they eat — and eating well consistently is hard for all of them. The brothers already know food, and they know this town. They think some of those people would pay for meals that are healthy, tasty, and matched to what they are training for.
 
-There are people who work long hours, people who train regularly, and people who care about what they eat — but preparing healthy food consistently is difficult.
+So they want to know two things. **Is this a business, and what should they do first?**
 
-The brothers already know food. They understand their customers. They also see that people are willing to pay for meals that are healthy, tasty, and reasonably matched to their nutritional goals.
-
-So they start thinking:
-
-**Could this become a business?**
-
-That is where we stop, and where you start.
+Nobody knows. Not them, and not us. That is where we stop and where you start.
 
 ## Your first contribution
 
@@ -28,66 +22,57 @@ Not a solution. Not a plan. This:
 
 > **Open an [Issue](../../issues) with one question you think we need to answer before we can decide whether this business makes sense.**
 
-That is the whole of the first step. One question. It takes two minutes and it is a real contribution — the question list for this problem does not exist yet, and it is going to be built by whoever turns up.
+One question. It takes two minutes and it is a real contribution — the question list for this problem does not exist yet, and it will be built by whoever turns up.
 
-Your second contribution is to pick a question — yours or someone else's — and think it through in the open.
+That is the whole of the first step, and it is the whole of what is being asked of you. Everything below is for after you have done it.
 
-## What we are not doing
+## Five ways in
 
-Not an app. Not code. Not a technology choice.
+Five briefs sit in [`problems/`](problems). Each comes at the same undecided business from a different direction, and each names something nobody has worked out yet.
 
-And not assuming that a meal-delivery business is even the right answer.
+| Problem | For | Reads primarily |
+|---|---|---|
+| [`problems/product-engineering.md`](problems/product-engineering.md) — a working kitchen, and no idea what would have to exist first | Engineering | whether they know what not to build |
+| [`problems/product-design.md`](problems/product-design.md) — nobody has described what a real person goes through to want this food, get it, eat it, and decide whether to do it again | Design | whether they can see |
+| [`problems/data-and-business-value.md`](problems/data-and-business-value.md) — the decision needs numbers, and nothing has been measured | Data / business value | whether they build for the business or for the data |
+| [`problems/project-management.md`](problems/project-management.md) — two people, no money for a third pair of hands; what happens first and what must not happen yet | PM / ops | whether they can sequence under a real constraint, and know when to stop |
+| [`problems/quality.md`](problems/quality.md) — what breaks first, and how long before the two of them find out | Quality | whether they can say what their own work does not cover |
 
-If a pull request contains code, it gets closed. We build after we have agreed what is worth building and why. That is not a rule invented for this exercise — it is how we work.
+Read them as five whole questions about the same business, not as five parts of one job. Nobody is dividing the work between you. Two people can take the same brief and reach opposite conclusions, and that is a useful thing to happen rather than a clash to sort out.
 
-## The cycle
+**Every one of them can end in *don't do this*.** That is a real answer, not a failed attempt at the other one. A brief that could only conclude yes would not have been worth writing, and none of these were written that way.
+
+You do not have to pick one. If none of them sounds like you, the first contribution above stands on its own, and much of the work here will happen in Issues among people who never chose a brief. If you do pick one, pick the one you cannot stop thinking about rather than the one that matches what you think you are. A brief is a direction to attack from, not a job title.
+
+## Two rules
+
+**No code.** Not an app, not a prototype, not a technology choice. If a pull request contains code, it gets closed. We build after we have agreed what is worth building and why — that is not a rule invented for this exercise, it is how we work.
+
+**No fieldwork required.** Nothing here asks you to go anywhere or interview anyone. Reasoning, arithmetic, things you can look up, and what you already know from living in Dwarahat are enough to do real work on this. If you happen to be able to ask somebody, that is a bonus and never a requirement.
+
+## How the work moves
 
 Not *think, write your final answer, submit*. This, repeatedly:
 
-**1. Notice.** Something catches your attention. *"I'm not sure there are enough people in Dwarahat who'd want this."* Don't solve it. Turn it into a question or a hypothesis.
+**Notice.** Something catches your attention. *"I'm not sure there are enough people in Dwarahat who'd want this."* Don't solve it. Turn it into a question.
 
-**2. Look into it.** Do something that makes you less unsure than you were. Think it through properly. Do the arithmetic. Look something up. Use what you already know from living here. And if you happen to be able to ask somebody, that's a bonus — but **you do not need to go anywhere or interview anyone to contribute here.** Most of the useful work on this problem can be done sitting down.
+**Look into it.** Do something that makes you less unsure than you were.
 
-**3. Contribute.** Make your thinking visible — as a comment on an issue, or as a change to the problem statement.
+**Say it out loud.** As a comment on an issue, or as a change to the problem statement. Then let someone argue with you.
 
-**4. Discuss.** Say what you think it means, and let someone argue with you.
+**Change your mind.** *"I argued the opposite of this last week. Here is what shifted it."* That is a good outcome, not a failure, and it will be treated as one of the better things that happens here.
 
-> *"I don't think we've agreed on what these brothers are actually selling. Two of us seem to be answering different questions."*
+**Merge it.** When the group agrees something genuinely improves our understanding, it goes into [`PROBLEM.md`](PROBLEM.md) by pull request. So that file stays the group's current best understanding, not a log of everything anyone ever thought.
 
-**5. Improve.** Go back to it.
-
-> *"I argued the opposite of this last week. I've changed my mind, and here's what changed it."*
-
-That is a good outcome, not a failure, and it will be treated as one of the better things that happens here.
-
-**6. Merge.** When the group agrees something genuinely improves our understanding, it goes into [`PROBLEM.md`](PROBLEM.md). So the problem statement stays the group's current best understanding — not a log of everything anyone ever thought.
-
-## What counts as a contribution
-
-Any one of these:
-
-| | Example |
-|---|---|
-| **Ask** | "Who is actually the customer here?" |
-| **Reason it through** | "I worked through the numbers on this and it doesn't come out where I expected." |
-| **Bring what you know** | "I've lived here for three years, and what's written above doesn't match what I see." |
-| **Challenge** | "I don't think this is actually the problem we think it is." |
-| **Name an assumption** | "We've been treating something as a fact when nobody has checked it." |
-| **Propose an experiment** | "Before building anything — here's the cheapest way to find out if this is real." |
-| **Improve an idea** | "The proposal above misses something. Here's what." |
-| **Change your mind** | "I thought X. Now I think Z, and here's what shifted it." |
-
-The last one is the most valuable and the rarest. Do it out loud.
-
-**Say what your thinking rests on.** A guess labelled as a guess is a genuine contribution. A guess presented as a fact isn't. That's the only real standard here.
+Underneath all of it: **say what your thinking rests on.** A guess labelled as a guess is a genuine contribution. A guess presented as a fact is not. That is the only real standard here.
 
 ## How to actually contribute
 
-**Questions and discussion → [Issues](../../issues).** Nothing to install, works on a phone. This is where most of the work happens.
+**Questions and discussion → [Issues](../../issues).** Nothing to install, works on a phone. Most of the work happens here.
 
-**Changes to the problem statement → a Pull Request.** Two ways, pick whichever you're comfortable with.
+**Changes to the problem statement → a Pull Request.** Two ways, pick whichever you are comfortable with.
 
-*From the browser, if you've never used Git:*
+*From the browser, if you have never used Git:*
 
 > Open the file → click the pencil icon → make your change → "Create a new branch and start a pull request" → describe it → done.
 
@@ -108,15 +93,17 @@ What am I unsure about?
 
 That last question is not a formality. Saying what might be wrong with your own contribution is worth more here than sounding certain.
 
+Pick up an issue by saying so in a comment, and reference it in your pull request (`Closes #13`) so the chain from question to reasoning to decision stays traceable.
+
 ## Where things live
 
-Two places, and that's deliberate.
+Three places, and the difference between them matters.
 
-**[Issues](../../issues)** — every open question, and all the discussion around it. This is where most of the work happens, and where almost all of your contributions will live.
+**[Issues](../../issues)** — every open question, and all the discussion around it. Almost all of your contributions will live here.
 
-**[`PROBLEM.md`](PROBLEM.md)** — the one file. It holds the situation as we currently understand it, the assumptions we're carrying, and what we've worked out that we didn't know at the start. It changes by Pull Request as we learn things.
+**[`problems/`](problems)** — the five briefs. They set directions and they do not change.
 
-Pick up an issue by saying so in a comment. Reference it in your pull request (`Closes #13`) so the chain from question to reasoning to decision stays traceable.
+**[`PROBLEM.md`](PROBLEM.md)** — the one file that does change. It holds the situation as we currently understand it, the assumptions we are carrying, and what we have worked out that we did not know at the start. It moves by pull request, whichever direction the work came from.
 
 ## Work with each other
 
@@ -126,7 +113,7 @@ Build on someone else's thinking. Try to break an idea before trying to improve 
 
 **One rule that helps: before you open a new question, comment on somebody else's.**
 
-There is no daily quota and you are not expected to show up every day. Contribute when you have something that moves the problem forward.
+There is no daily quota and nobody is expected to show up every day. Contribute when you have something that moves the problem forward.
 
 ## The shape of it
 
@@ -134,7 +121,7 @@ About three weeks.
 
 **Week one — understand.** Who is this for, and what is actually broken? Not "people want healthy food." Who specifically, what do they do instead today, and what does that cost them in money or time or both. Don't try to solve anything yet.
 
-**Week two — go deeper.** What would make this hard, here specifically? You know Dwarahat better than almost anyone who might look at this problem — the weather, the roads, what's available and what isn't, what people around you actually eat, what things cost. That's real information and most people analysing this wouldn't have it. Use it.
+**Week two — go deeper.** What would make this hard, here specifically? You know Dwarahat better than almost anyone who might look at this problem — the weather, the roads, what is available and what is not, what people around you actually eat, what things cost. That is real information, and most people analysing this would not have it. Use it.
 
 **Week three — challenge, then decide.** Try to break your own current understanding. Then work out whether the numbers can work, and what the first move should be.
 
@@ -142,7 +129,7 @@ Food has far more moving parts than it looks like from the outside, and some of 
 
 ## Then we present
 
-Deepak will be at KEC at the end of August or the start of September. Whoever has been working on this presents what we've got — in person, and to each other.
+Deepak will be at KEC in person at the end of it. Whoever has been working on this presents what we have got — to him, and to each other.
 
 Not a project presentation. The ask is: **convince me.** Which means answering:
 
@@ -166,7 +153,7 @@ That last one is the hard one.
 
 Nothing here is graded and there is no answer key.
 
-There is a view on this from our side, and it is being held back until you've done yours. Hearing it first would only give you something to agree with.
+There is a view on this from our side, and it is being held back until you have done yours. Hearing it first would only give you something to agree with.
 
 **What is being read is not who is cleverest. It is how you think when nobody has given you the answer first.**
 
@@ -202,8 +189,8 @@ Technology is the consequence of understanding the problem, not the starting poi
 
 ## Getting help
 
-New to GitHub? Opening an issue takes two minutes and needs nothing installed.
+If you are new to GitHub, opening an issue takes two minutes and needs nothing installed.
 
-Stuck? Walk into the ColoredCow office on campus in the T&P building. Abhishek is there and will get you set up.
+If you are stuck, walk into the ColoredCow office on campus in the T&P building. Abhishek is there and will get you set up.
 
 And if GitHub is genuinely blocking you, email instead. Don't let the tool be the reason you didn't contribute.
